@@ -24,7 +24,7 @@ Make sure the first line contains the whole API key (no spaces).
 
 Then when the application loads the API key field will be automatically populated.
 
-If you have trouble compiling with the 'Telerik' dependencies, it might be worth just removing the controls and use the standard one shipped with VS (textboxes and what not). I'll probably remove them myself at some point...
+If you have trouble compiling with the 'Telerik' dependencies, it might be worth just removing the controls and references and use the standard ones shipped with VS (textboxes and what not). I'll probably remove them myself at some point...
 
 Use however you like!
 
