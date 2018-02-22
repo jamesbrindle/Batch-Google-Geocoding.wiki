@@ -1,4 +1,4 @@
-## # **Google Geolocation / Geocoding**
+## # **Google Geolocation / Geocoding / Batch Processing**
 
 This is a simple WinForms application that uses Google's Geocoding service to map an address and give the Latitude and Longitude coordinates. It features batch processing of addresses (up to thousands at a time depending on your developer API - Currently it's 2,500 free before the limit is reached).
 
