@@ -12,7 +12,7 @@ Once that's up and running, clone or download this solution, and compile in Visu
 
 Using the application is hopefully relatively straight forward.
 
-So that you don't have to keep entering your Google API key, you can simple create a file in the bin directory (or whatever the programs working directory is) called: 
+So that you don't have to keep entering your Google API key, you can simply create a file in the bin directory (or whatever the program's working directory is) called: 
 
     GoogleAPIKeyt.txt
 
@@ -22,8 +22,9 @@ I.e:
 
 Make sure the first line contains the whole API key (no spaces).
 
-Then when the application loads the API key will field will be repopulated.
+Then when the application loads the API key field will be automatically populated.
 
-If you have trouble compiling with the 'Telerik' dependencies, it might be worth just removing the controls and use add the standard one shipped with VS (textboxes and what not). I'll probably remove them myself at some point...
+If you have trouble compiling with the 'Telerik' dependencies, it might be worth just removing the controls and use the standard one shipped with VS (textboxes and what not). I'll probably remove them myself at some point...
 
+Use however you like!
 
